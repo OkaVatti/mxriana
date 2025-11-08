@@ -1,0 +1,33 @@
+.PHONY: build run test format lint clean install
+
+build:
+	crystal build src/mxriana.cr
+
+release:
+	crystal build --release --no-debug src/mxriana.cr
+
+run:
+	crystal run src/mxriana.cr
+
+test:
+	crystal spec
+
+format:
+	crystal tool format
+
+lint:
+	./bin/ameba
+
+clean:
+	rm -f mxriana
+	rm -f mxriana.dwarf
+	rm -f *.db *.db-shm *.db-wal
+
+install:
+	shards install
+
+deps: install
+
+all: install build
+
+dev: install run

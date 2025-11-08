@@ -1,0 +1,50 @@
+name: mxriana
+version: 0.1.0
+
+authors:
+  - Sapphirus sapphirus@mail.i2p
+
+description: |
+  Real-time end-to-end encrypted email for I2P/I2P+
+
+crystal: ~> 1.18.2
+
+license: MIT
+
+targets:
+  mxriana:
+    main: src/mxriana.cr
+
+dependencies:
+  kemal:
+    github: kemalcr/kemal
+    # version: ~> 1.7.3
+  
+  sodium:
+    github: OkaVatti/sodium.cr
+    # version: ~> 1.2.3
+  
+  db:
+    github: crystal-lang/crystal-db
+    # version: ~> 0.13.0
+  
+  sqlite3:
+    github: crystal-lang/crystal-sqlite3
+    # version: ~> 0.21.0
+  
+  jwt:
+    github: crystal-community/jwt
+    # version: ~> 1.6.0
+  
+  redis:
+    github: stefanwille/crystal-redis
+    # version: ~> 2.9.1
+
+development_dependencies:
+  ameba:
+    github: crystal-ameba/ameba
+    # version: ~> 1.6.0
+  
+  spec-kemal:
+    github: kemalcr/spec-kemal
+    # version: ~> 1.0.0
